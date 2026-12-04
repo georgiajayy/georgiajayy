@@ -2,9 +2,9 @@
   <img src="assets/logo-v2.png" alt="Georgia Jayy" width="280">
 </p>
 
-<h3 align="center">Media, Culture & Tech · Research, Programming & Analytics</h3>
+<h3 align="center">Journalism, Culture & Data · Research, Programming & Storytelling</h3>
 
-<p align="center"><em>Collecting the weird and the alternative. Turning it into work that moves people.</em></p>
+<p align="center"><em>Investigating the weird and the alternative. Turning it into stories that move people.</em></p>
 
 <p align="center">
   <img src="assets/banner.gif" alt="Creative banner" width="450">

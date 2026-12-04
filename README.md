@@ -13,7 +13,7 @@
 ---
 
 ### About
-UCL Media graduate working across cultural insight, creative strategy, and technology. I explore how subcultures and digital communities shape behaviour, combining audience research and creative thinking with SQL, Python, C, and data tools to investigate ideas, uncover patterns, and build solutions.
+UCL Media graduate working across data journalism, cultural research, and digital storytelling. I investigate how subcultures and online communities shape politics, sports, and entertainment, combining audience research and reporting with SQL, Python, C, and data tools to uncover patterns and tell clear, compelling stories.
 
 ### Toolkit
 
